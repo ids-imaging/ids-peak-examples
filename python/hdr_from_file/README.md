@@ -20,6 +20,6 @@ As you can see there are some black spots throughout the right side of the image
 the tone mapped image. This is an effect due to over exposure in the input images.
 
 ## Documentation
-For detailed information about HDR processing, response curves, and tone mapping, have a look at this
-[Guide](https://en.ids-imaging.com/manuals/ids-peak/ids-peak-icv-documentation/en/guide_hdr.html)
-provided in the library documentation.
+For detailed information about HDR processing, response curves, and tone mapping, take a look at this
+[Guide](https://en.ids-imaging.com/manuals/ids-peak/ids-peak-sdk-documentation/en/guides/image_processing/hdr.html)
+provided in the IDS peak SDK documentation.
