@@ -75,7 +75,7 @@ python3 example_name.py
 - [Open Camera](open_camera) Shows how to enumerate devices and access device information.
 - [Point Cloud From File](point_cloud_from_file) Shows how to create a point cloud with mapped Mono data using
   `IDS peak ICV`.
-- [Reconnect](reconnect) Shows how to use the automatic device reconnect feature of the IDS peak API and how to react to
+- [Reconnect](reconnect) Shows how to use the automatic device reconnect feature of the IDS peak genericAPI and how to react to
   connection state changes.
 - [Record Video](record_video) Shows how to use the VideoWriter of the IDS peak IPL to create a video sequence.
 - [Software Trigger](software_trigger) Shows how to use the software trigger to acquire images.

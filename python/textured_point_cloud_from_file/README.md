@@ -14,8 +14,8 @@ Observed scene:
 Resulting textured point cloud:
 ![rendered_textured_pointcloud.png](../../data/textured_pointcloud_from_file/rendered_textured_pointcloud.png)
 
-For a complete step-by-step tutorial on multi-camera setup and calibration, please refer to our website guide:
-[Guide: Textured Point Cloud](https://de.ids-imaging.com/manuals/ids-peak/ids-peak-icv-documentation/en/guide_textured_point_cloud.html)
+For a complete step-by-step tutorial on multi-camera setup and calibration, please refer to the
+[Textured Point Cloud guide](https://en.ids-imaging.com/manuals/ids-peak/ids-peak-sdk-documentation/en/guides/processing_3d/textured_point_cloud.html)
 
 ## Requirements
 

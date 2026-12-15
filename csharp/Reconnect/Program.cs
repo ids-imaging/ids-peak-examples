@@ -1,7 +1,7 @@
 /// <summary>
 /// The Reconnect example demonstrates how to detect device connection changes
 /// and reliably handle temporary disconnections in a C# application using the
-/// IDS peak API. It shows how to monitor device removal, loss of connection,
+/// IDS peak genericAPI. It shows how to monitor device removal, loss of connection,
 /// and subsequent reconnection, and how to safely resume image acquisition
 /// once the device becomes available again.
 /// </summary>

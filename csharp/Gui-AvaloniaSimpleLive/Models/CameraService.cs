@@ -34,7 +34,7 @@ using Image = IDSImaging.Peak.ICV.Types.Image;
 namespace IDSImaging.Peak.Examples.AvaloniaSimpleLive.Models;
 
 /// <summary>
-///     Wraps the IDS Peak API to provide camera enumeration, device opening,
+///     Wraps the IDS peak genericAPI to provide camera enumeration, device opening,
 ///     image acquisition, and parameter control (exposure, gain, framerate, focus).
 ///     Reconnect handling is included to recover from temporary disconnections.
 /// </summary>
