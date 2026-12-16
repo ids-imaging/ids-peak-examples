@@ -222,7 +222,7 @@ class RecordVideoExample:
                 video_writer.Append(
                     ids_peak_ipl.Image.CreateFromSizeAndPythonBuffer(
                         converted_image.pixel_format.value,
-                        data, # type: ignore[arg-type]
+                        data,
                         converted_image.width,
                         converted_image.height,
                     )

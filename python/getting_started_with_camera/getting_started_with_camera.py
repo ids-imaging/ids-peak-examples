@@ -72,7 +72,7 @@ def main() -> int:
         # Acquire 5 images and wrap them as ICV images
         for i in range(5):
             # Wait for a finished buffer (timeout: 5000 ms) and guard it
-            with BufferGuard(data_stream.WaitForFinishedBuffer(5000)) as buffer:  # type: ignore[arg-type]
+            with BufferGuard(data_stream.WaitForFinishedBuffer(5000)) as buffer:
                 # Create an ICV image from the buffer's ImageView
                 image = Image.create_from_image_view(
                     buffer.ToImageView()
